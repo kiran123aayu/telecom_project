@@ -14,3 +14,5 @@ rdd2= sc.parallelize([3 ,9,8,65,4])
 
 print(rdd1.collect())
 print(rdd2.collect())
+
+print(rdd1.union(rdd2).collect())

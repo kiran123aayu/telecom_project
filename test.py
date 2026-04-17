@@ -16,3 +16,6 @@ print(rdd1.collect())
 print(rdd2.collect())
 
 print(rdd1.union(rdd2).collect())
+
+
+print(rdd1.max())
